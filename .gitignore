@@ -1,9 +1,30 @@
 node_modules
 dist
-.next
-turbo-cache
+.next*
+.turbo*
 .env
 .env.local
+.dev.vars
 *.log
 pnpm-debug.log
+*.ndjson
 coverage
+.idea
+.trae
+.trae/
+.vercel
+.learnings/
+
+# Cloudflare/Turbo/Next build output must never be committed.
+.wrangler/
+apps/worker/.wrangler/
+.turbo/
+
+# 采集产物（可重跑生成）：node scripts/harvest-*.mjs
+data/
+
+# npm cache generated in-repo
+.npm-cache/
+
+# Local Netlify folder
+.netlify
